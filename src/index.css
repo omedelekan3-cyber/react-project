@@ -1,0 +1,25 @@
+:root {
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  color: #23332d;
+  background: #f5f3ed;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 14% 12%, rgba(216, 224, 204, 0.6), transparent 34rem),
+    #f5f3ed;
+}
+
+button,
+h1,
+h2,
+p {
+  font-family: inherit;
+}
